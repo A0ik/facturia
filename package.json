@@ -1,0 +1,17 @@
+{
+  "name": "factur'ia",
+  "version": "1.0.0",
+  "description": "> Tu parles, on facture. L'IA transcrit, structure, génère un PDF conforme e-invoicing 2026.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently --names \"BACKEND,EXPO\" --prefix-colors \"cyan,magenta\" \"npm run dev --prefix facturia-backend\" \"npm start --prefix facturia\"",
+    "install:all": "npm install --prefix facturia-backend && npm install --prefix facturia"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
